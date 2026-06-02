@@ -10,9 +10,9 @@
  boto3==1.35.92
  kubernetes
  coverage
- git+https://github.com/EOEPCA/zoo-calrissian-runner.git@develop
- git+https://github.com/ZOO-Project/zoo-argowf-runner.git@develop
- git+https://github.com/ZOO-Project/zoo-wes-runner.git@main
+ git+https://github.com/EOEPCA/zoo-calrissian-runner.git@f5ec4dc6833611c0b7923f8df186f685e17bf31e
+ git+https://github.com/ZOO-Project/zoo-argowf-runner.git@17ea83a7aeaf5e6c3588e4b663d0e80c6fe9ae1e
+ git+https://github.com/ZOO-Project/zoo-wes-runner.git@b6f525fcfa0cd6546f8facd2197c089f21296e4c
  cheetah3
  redis
  CloudEvents

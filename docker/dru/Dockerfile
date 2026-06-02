@@ -231,9 +231,10 @@ RUN date && mkdir /tmp/cookiecutter-templates && \
     pip install hatch && \
     # Using the latest version of pycalrissian with the fix for the RBAC
     cd /tmp && \
-    git clone -b develop https://github.com/Terradue/pycalrissian.git && \
+    git clone https://github.com/Terradue/pycalrissian.git && \
     cd pycalrissian && \
-    hatch build && \
+    git checkout 6b10b7a0bb0226f85a19bf24934bd36b06fedfaf && \
+    pip wheel --no-deps -w dist .  && \
     pip install ./dist/pycalrissian-0.8.0-py3-none-any.whl && \
     cd .. && \
     pip install -r /tmp/requirements.txt && \
